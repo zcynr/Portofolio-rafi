@@ -1,0 +1,57 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{
+background:radial-gradient(circle at top,#1e1b4b,#020617,#000);
+color:white
+}
+header{
+position:fixed;
+top:0;width:100%;
+background:rgba(0,0,0,.7);
+display:flex;
+justify-content:space-between;
+padding:15px 50px;
+z-index:1000
+}
+nav a{
+color:white;
+margin-left:15px;
+text-decoration:none;
+font-weight:bold
+}
+section{
+min-height:100vh;
+padding:100px 50px
+}
+.home{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center
+}
+.typing{color:#c084fc;font-size:1.5rem}
+.btn{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:linear-gradient(135deg,#7c3aed,#c084fc);
+color:white;
+border-radius:25px;
+cursor:pointer
+}
+.skills-list,.projects-box,.fame-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px
+}
+.skill,.project,.fame-card{
+background:#020617;
+padding:20px;
+border-radius:15px;
+text-align:center
+}
+footer{
+text-align:center;
+padding:20px;
+background:black
+}
